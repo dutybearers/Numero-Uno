@@ -1,0 +1,6 @@
+{
+  "name": "ShopScan POS",
+  "description": "Offline-first retail supermarket, shop inventory, barcode scanning, and point-of-sale management system.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
